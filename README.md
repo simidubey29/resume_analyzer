@@ -68,26 +68,6 @@ resume_analyzer/
   - Docker  
   - Cloud Basics  
 
-## ▶️ How It Works
-
-1. User uploads an **old resume** and a **new resume**
-2. `file_parser.py` extracts text from both files
-3. `analyzer.py` compares:
-   - Content changes
-   - Skill additions/removals
-4. The app displays:
-   - 📈 Improvement Score
-   - 🧠 Missing Skills
-
-
-
-## 🧪 Sample Output
-
-- **Improvement Score:** `78 / 100`
-- **Missing Skills:**  
-  - SQL  
-  - Docker  
-  - Cloud Basics  
 
 
 
